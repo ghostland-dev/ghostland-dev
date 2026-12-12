@@ -18,6 +18,8 @@ Based in Rouen, France. Open to DevOps, platform engineering and cloud roles in 
 - **[safebump](https://github.com/ghostland-dev/safebump)**: tells you whether a dependency upgrade breaks your code before you merge it. TypeScript.
 - **[kubernetes-yaml-generator](https://github.com/ghostland-dev/kubernetes-yaml-generator)**: a browser-based generator of secure-by-default Kubernetes manifests, with a built-in security review. React and TypeScript.
 - **[InfraShape](https://github.com/ghostland-dev/infrashape)**: a browser-based workspace to see, understand and secure infrastructure as code. It turns Terraform, Kubernetes, Helm, Docker, Ansible and CI/CD files into live diagrams and runs a built-in security analyzer. TypeScript.
+- **[nostr-voting](https://github.com/ghostland-dev/nostr-voting)**: a voting app on the Nostr protocol, with an admin panel to create polls. React and Tailwind.
+- **[satoshi-square-quiz](https://github.com/ghostland-dev/satoshi-square-quiz)**: a progressive web app that combines blockchain technology with interactive quiz games. Next.js and TypeScript.
 
 ## Experience
 
@@ -37,6 +39,7 @@ Based in Rouen, France. Open to DevOps, platform engineering and cloud roles in 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 
 **Frameworks**
 
@@ -75,6 +78,12 @@ Based in Rouen, France. Open to DevOps, platform engineering and cloud roles in 
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+
+**Blockchain and decentralized web**
+
+![Nostr](https://img.shields.io/badge/Nostr-8E30EB?style=flat-square)
+
+Smart contracts in Solidity, decentralized social and voting apps on the Nostr protocol.
 
 **Platform engineering and observability**
 
