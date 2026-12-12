@@ -17,6 +17,7 @@ Based in Rouen, France. Open to DevOps, platform engineering and cloud roles in 
 - **[sceau](https://github.com/ghostland-dev/sceau)**: hybrid file encryption with ML-KEM, ECDH P-384 and AES-256-GCM. Go. Unaudited prototype.
 - **[safebump](https://github.com/ghostland-dev/safebump)**: tells you whether a dependency upgrade breaks your code before you merge it. TypeScript.
 - **[kubernetes-yaml-generator](https://github.com/ghostland-dev/kubernetes-yaml-generator)**: a browser-based generator of secure-by-default Kubernetes manifests, with a built-in security review. React and TypeScript.
+- **[InfraShape](https://github.com/ghostland-dev/infrashape)**: a browser-based workspace to see, understand and secure infrastructure as code. It turns Terraform, Kubernetes, Helm, Docker, Ansible and CI/CD files into live diagrams and runs a built-in security analyzer. TypeScript.
 
 ## Experience
 
