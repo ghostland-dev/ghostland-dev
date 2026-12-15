@@ -1,25 +1,242 @@
 # Ismail Mouyahada
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismail--mouyahada-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-mouyahada)
-[![Website](https://img.shields.io/badge/Website-ismail--mouyahada.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.ismail-mouyahada.com)
-[![GitHub followers](https://img.shields.io/github/followers/ghostland-dev?style=flat-square&logo=github&label=Followers)](https://github.com/ghostland-dev?tab=followers)
+<p>
+<a href="https://www.linkedin.com/in/ismail-mouyahada"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.ismail-mouyahada.com"><img alt="Website" src="https://img.shields.io/badge/ismail--mouyahada.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
 ![Location](https://img.shields.io/badge/Based%20in-Rouen%2C%20France-555555?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-DevOps%20and%20platform%20roles-2ea44f?style=flat-square)
+[![GitHub followers](https://img.shields.io/github/followers/ghostland-dev?style=flat-square&logo=github&label=Followers)](https://github.com/ghostland-dev?tab=followers)
 
 Software and DevOps engineer. I work on CI/CD, Kubernetes and cloud platforms, and I build open-source security tools.
 
 Based in Rouen, France. Open to DevOps, platform engineering and cloud roles in Rouen, Paris or remote. Available immediately.
 
-## Selected projects
+## Projects
 
-- **[DSO](https://github.com/dso-cli/dso-cli)**: a local DevSecOps assistant for the command line. It runs more than 20 security tools (SAST, secrets, dependencies, IaC, containers, SBOM), detects issues and proposes fixes.
-- **[mandat](https://github.com/ghostland-dev/mandat)**: verifiable permissions for AI agents, with signed mandates, taint tracking for untrusted data and tamper-evident receipts. Go. Prototype.
-- **[sceau](https://github.com/ghostland-dev/sceau)**: hybrid file encryption with ML-KEM, ECDH P-384 and AES-256-GCM. Go. Unaudited prototype.
-- **[safebump](https://github.com/ghostland-dev/safebump)**: tells you whether a dependency upgrade breaks your code before you merge it. TypeScript.
-- **[kubernetes-yaml-generator](https://github.com/ghostland-dev/kubernetes-yaml-generator)**: a browser-based generator of secure-by-default Kubernetes manifests, with a built-in security review. React and TypeScript.
-- **[InfraShape](https://github.com/ghostland-dev/infrashape)**: a browser-based workspace to see, understand and secure infrastructure as code. It turns Terraform, Kubernetes, Helm, Docker, Ansible and CI/CD files into live diagrams and runs a built-in security analyzer. TypeScript.
-- **[nostr-voting](https://github.com/ghostland-dev/nostr-voting)**: a voting app on the Nostr protocol, with an admin panel to create polls. React and Tailwind.
-- **[satoshi-square-quiz](https://github.com/ghostland-dev/satoshi-square-quiz)**: a progressive web app that combines blockchain technology with interactive quiz games. Next.js and TypeScript.
+### Security and DevOps
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/dso-cli/dso-cli">DSO</a></h4>
+
+Local DevSecOps assistant for the command line. Runs 20+ security tools (SAST, secrets, dependencies, IaC, containers, SBOM), detects issues and proposes fixes.
+
+<p>
+<a href="https://dso-cli.github.io/dso-cli/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/dso-cli/dso-cli"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="CLI" src="https://img.shields.io/badge/CLI-4D4D4D?style=flat-square&logo=gnubash&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/infrashape">InfraShape</a></h4>
+
+Turns Terraform, Kubernetes, Helm, Docker, Ansible and CI/CD files into live diagrams, with a built-in security analyzer. Runs in the browser.
+
+<p>
+<a href="https://ghostland-dev.github.io/infrashape/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/infrashape"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/mandat">mandat</a></h4>
+
+Verifiable permissions for AI agents: signed mandates, taint tracking for untrusted data and tamper-evident receipts. Prototype.
+
+<p>
+<a href="https://ghostland-dev.github.io/mandat/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/mandat"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/sceau">sceau</a></h4>
+
+Hybrid file encryption with ML-KEM, ECDH P-384 and AES-256-GCM. Unaudited prototype.
+
+<p>
+<a href="https://ghostland-dev.github.io/sceau/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/sceau"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/safebump">safebump</a></h4>
+
+Tells you whether a dependency upgrade breaks your code before you merge it: diffs the package API and checks every call site.
+
+<p>
+<a href="https://ghostland-dev.github.io/safebump/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/safebump"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/kubernetes-yaml-generator">Kubernetes YAML Generator</a></h4>
+
+Generates secure-by-default Kubernetes manifests in the browser, with a built-in security review.
+
+<p>
+<a href="https://ghostland-dev.github.io/kubernetes-yaml-generator/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/kubernetes-yaml-generator"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+</td>
+</tr>
+</table>
+
+### Computer vision and AI
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/opencv-projects">Computer Vision Showcase</a></h4>
+
+Five computer vision and AI projects in one place, each with a live demo you can try in the browser.
+
+<p>
+<a href="https://ghostland-dev.github.io/opencv-projects/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/opencv-projects"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/parking-spot-detector">Parking Spot Detector</a></h4>
+
+Counts free and occupied parking spots in any car park photo, aerial or angled, near or far. Two YOLO11 models run in the browser with WebGPU.
+
+<p>
+<a href="https://ghostland-dev.github.io/parking-spot-detector/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/parking-spot-detector"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="YOLO11" src="https://img.shields.io/badge/YOLO11-111F68?style=flat-square&logo=yolo&logoColor=white">
+<img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/stream-text-blur">Stream Text Blur</a></h4>
+
+Finds and hides sensitive text (emails, keys, passwords, cards) in screenshots and stream frames with OCR, before you go live.
+
+<p>
+<a href="https://ghostland-dev.github.io/stream-text-blur/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/stream-text-blur"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Tesseract" src="https://img.shields.io/badge/Tesseract-3C78D8?style=flat-square">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/geo-exploration-ai">Geo Exploration AI</a></h4>
+
+Geological and mining exploration: multimodal analysis, 3D subsurface model and drilling optimization. Streamlit app running in the browser.
+
+<p>
+<a href="https://ghostland-dev.github.io/geo-exploration-ai/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/geo-exploration-ai"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/creative-ai-engine">Creative AI Engine</a></h4>
+
+Prototype creative AI that generates ideas, art briefs, poems, music sketches and scientific concepts. PyTorch model behind a Flask API.
+
+<p>
+<a href="https://ghostland-dev.github.io/creative-ai-engine/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/creative-ai-engine"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img alt="Flask" src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/pyqt-screen-recorder">PyQt Screen Recorder</a></h4>
+
+Cross-platform desktop screen and microphone recorder with live preview. The demo page records your screen in the browser.
+
+<p>
+<a href="https://ghostland-dev.github.io/pyqt-screen-recorder/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/pyqt-screen-recorder"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="PyQt6" src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+</p>
+
+</td>
+</tr>
+</table>
+
+### Web apps
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/nostr-voting">nostr-voting</a></h4>
+
+Voting app on the Nostr protocol, with an admin panel to create polls.
+
+<p>
+<a href="https://ghostland-dev.github.io/nostr-voting/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-2ea44f?style=flat-square&logo=githubpages&logoColor=white"></a>
+<a href="https://github.com/ghostland-dev/nostr-voting"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/ghostland-dev/satoshi-square-quiz">satoshi-square-quiz</a></h4>
+
+Progressive web app that combines blockchain technology with interactive quiz games.
+
+<p>
+<a href="https://github.com/ghostland-dev/satoshi-square-quiz"><img alt="Source" src="https://img.shields.io/badge/Source-24292f?style=flat-square&logo=github&logoColor=white"></a>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+</td>
+</tr>
+</table>
+
+[See all repositories](https://github.com/ghostland-dev?tab=repositories)
 
 ## Experience
 
@@ -93,4 +310,4 @@ GitOps with Argo CD, production support and incident response, post-incident rev
 
 ## Contact
 
-[Website](https://www.ismail-mouyahada.com) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada)
+[Website](https://www.ismail-mouyahada.com) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada) · [GitHub](https://github.com/ghostland-dev)
